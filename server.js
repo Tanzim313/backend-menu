@@ -16,7 +16,7 @@ connectDB();
 
 // Middleware
 app.use(cors({
-  origin: process.env.CLIENT_URL || 'http://localhost:5173',
+  origin: process.env.CLIENT_URL || 'https://iiuchallmealmanagement.netlify.app/',
   credentials: true,
 }));
 app.use(express.json());
